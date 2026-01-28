@@ -1,0 +1,19 @@
+# Compiled executables
+client
+server
+server_concurrent
+
+# Object files
+*.o
+*.obj
+
+# IDE files
+.idea/
+
+# macOS system files
+.DS_Store
+
+# Output files (if regenerated)
+output.txt
+output1.txt
+output2.txt
